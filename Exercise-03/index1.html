@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Sign Up</h2>
+
+    <form>
+
+        <h3><span>1</span> Your Basic Info</h3>
+
+        <label>Name:</label>
+        <input type="text" name="name">
+
+        <label>Email:</label>
+        <input type="email" name="email">
+
+        <label>Password:</label>
+        <input type="password" name="password">
+
+        <label>Age:</label>
+        <div class="radio">
+            <input type="radio" name="age" value="under13"> Under 13
+            <br>
+            <input type="radio" name="age" value="over13"> Over 13
+        </div>
+
+        <h3><span>2</span> Your Profile</h3>
+
+        <label>Bio:</label>
+        <textarea name="bio"></textarea>
+
+        <label>Job Role:</label>
+        <select name="job">
+            <option>Front-End Developer</option>
+            <option>Back-End Developer</option>
+            <option>Full Stack Developer</option>
+            <option>Designer</option>
+        </select>
+
+        <label>Interests:</label>
+        <div class="checkbox">
+            <input type="checkbox" name="interest" value="development"> Development
+            <br>
+            <input type="checkbox" name="interest" value="design"> Design
+            <br>
+            <input type="checkbox" name="interest" value="business"> Business
+        </div>
+
+        <button type="submit">Sign Up</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
